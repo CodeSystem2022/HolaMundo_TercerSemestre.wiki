@@ -14,7 +14,7 @@ Una clase en Java puede contener campos (variables) para representar el estado d
 
 La definición de una clase en Java sigue una sintaxis específica. Por lo general, comienza con la palabra clave class, seguida del nombre de la clase en mayúscula (convención de nomenclatura de camel case). Dentro de las llaves {}, se declaran los campos, métodos y constructores de la clase.
 
-Aquí se realiza una descripción de cada clase y su relación ejemplificada en un código visto en la clase 1 de Java, que se explica a continuación:
+Aquí se realiza una descripción de cada clase y su relación ejemplificada en un código visto en la clase 1 de Java. Se crea la clase hija ratón, desde la clase padre Dispositivo Entrada. Se crea un ID de cada objeto. Se efectúa un constructor desde clase padre con la finalidad de realizar un contador. Se explica a continuación:
 
 ### DispositivoEntrada:
 
