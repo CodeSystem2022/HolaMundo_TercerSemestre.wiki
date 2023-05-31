@@ -20,35 +20,34 @@ Aquí se realiza una descripción de cada clase y su relación ejemplificada en 
 
  Es una clase base abstracta que representa un dispositivo de entrada genérico. Tiene dos campos, tipoEntrada y marca, y proporciona los métodos de acceso correspondientes (getTipoEntrada y getMarca). El método getter "getMarca()" devuelve el valor actual de la variable "marca", mientras que el método setter "setMarca()" cambia el valor de la variable "marca" por el valor especificado en el argumento.El método "toString()" devuelve una cadena que representa el objeto "DispositivoEntrada" que contiene la información sobre el tipo de entrada y la marca del dispositivo
 
-URL git - Ejemplo de la clase 1: https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/DispositivoEntrada.java
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/DispositivoEntrada.java)
 
 ### Teclado y Raton: 
 Son subclases de DispositivoEntrada que representan un teclado y un ratón, respectivamente. Cada una tiene campos adicionales específicos (idTeclado e idRaton) y un contador estático para asignar valores únicos a esos campos.
 
-URL git - Ejemplo de la clase 1: https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/Teclado.java
-                                 https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/Raton.java
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/Teclado.java)
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/Raton.java)
 
 ### Monitor: 
 Es una clase independiente que representa un monitor. Tiene campos como idMonitor, marca y tamaño, y también tiene un contador estático para asignar valores únicos a idMonitor. No hereda de ninguna clase.
 
-URL git - Ejemplo de la clase 1: https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/Monitor.java
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/Monitor.java)
 
 ### Computadora: 
 Es una clase que representa una computadora. Tiene campos como idComputadora, nombre, monitor, teclado y raton. No hereda directamente de ninguna clase, pero utiliza la composición al tener objetos de las clases Monitor, Teclado y Raton como campos.
 
-URL git - Ejemplo de la clase 1:  https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/Computadora.java
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/Computadora.java)
 
 ### Orden: 
 
 Es una clase que representa una orden de compra de computadoras. Tiene campos como idOrden y un arreglo de objetos Computadora. También tiene un contador estático para asignar valores únicos a idOrden y un límite máximo de computadoras que se pueden agregar. Proporciona métodos para agregar computadoras al arreglo y mostrar la orden.
-
-URL git - Ejemplo de la clase 1: https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/Orden.java
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/Orden.java)
 
 ### Método main de la clase mundoPC1
 
 Se crean varios objetos de las diferentes clases mencionadas, se agregan a las órdenes y se muestra el contenido de las órdenes.
 
-URL git - Ejemplo de la clase 1:  https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/mundoPC.java
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana1/mundoPC.java)
 
 ## Constructores:
 Un constructor es un método especial que se utiliza para inicializar objetos de una clase. Se llama automáticamente cuando se crea una instancia (objeto) de esa clase utilizando el operador new. El constructor se utiliza para establecer los valores iniciales de los campos (variables) de un objeto y realizar cualquier otra inicialización necesaria.
