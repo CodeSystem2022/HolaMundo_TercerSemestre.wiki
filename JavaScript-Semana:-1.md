@@ -68,3 +68,6 @@ etiqueta1: for (var i = 0; i < 5; i++) {
     console.log(i, j);
   }
 }
+
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Javascript/Primer%20semana)
+
