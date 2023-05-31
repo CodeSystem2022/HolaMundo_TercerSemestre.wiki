@@ -9,7 +9,7 @@ En Javascript, existe un tipo de dato llamado objeto . Una primera forma de verl
 
 ### Crear objeto
 
-`const objeto = new Object();    // Evitar esta sintaxis en Javascript (no se suele usar)`
+`const objeto = new Object();    // Evitar esta sintaxis en Javascript (no se suele usar)`          
 `const objeto = {};             //Esta es la forma correcta`
 
 ### Función Anónima
@@ -118,3 +118,4 @@ Sintaxis Apply:
 
 
 ### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Javascript/Cuarta%20semana)
+### [Código de ejemplo2](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Javascript/Quinta%20semana)
