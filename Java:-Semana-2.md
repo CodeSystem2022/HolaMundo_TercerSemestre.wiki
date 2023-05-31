@@ -23,13 +23,13 @@ También tiene un bloque de inicialización no estático, que se ejecuta cada ve
 La clase tiene un método getIdPersona() para obtener el valor de idPersona.
 Sobrescribe el método toString() para proporcionar una representación de cadena de la instancia de la clase.
 
-https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/BloquesInicializacion/src/domain/Persona.java
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/BloquesInicializacion/src/domain/Persona.java)
 
 ### Clase TestBloqueInicializacion:
 
 Contiene el método main() donde se crean dos instancias de la clase Persona y se imprime la información de cada una.
 
-https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/BloquesInicializacion/src/test/TestBloqueInicializacion.java
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/BloquesInicializacion/src/test/TestBloqueInicializacion.java)
 
 ### Enumeración Continentes:
 
@@ -38,20 +38,21 @@ Cada constante de la enumeración tiene un número de países y una cantidad de 
 La enumeración tiene un constructor que toma estos valores y los asigna a los campos correspondientes.
 Proporciona métodos para obtener los valores de los campos (getPaises() y getHabitantes()).
 
-https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/Continentes.java
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/Continentes.java)
 
 ### Enumeración Dias:
 
 Define una enumeración que representa los días de la semana.
 Enumera los siete días de la semana como constantes.
-https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/Dias.java
+
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/Dias.java)
 
 ### Clase TestArgumentosVariables:
 
 Contiene el método main() donde se realizan pruebas con argumentos variables.
 Llama al método imprimirNumeros() varias veces, pasando diferentes conjuntos de números como argumentos.
 
-https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/TestArgumentosVariables.java
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/TestArgumentosVariables.java)
 
 ### Clase TestEnumeeraciones:
 
@@ -59,7 +60,7 @@ Contiene el método main() donde se realizan pruebas con enumeraciones.
 Imprime información sobre la enumeración Continentes y utiliza el método getPaises() y getHabitantes() para obtener los valores asociados a la constante AMERICA.
 Llama al método indicarDiaSemana() pasando diferentes constantes de la enumeración Dias para mostrar qué día de la semana es.
 
-https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/TestEnumeeraciones.java
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/TestEnumeeraciones.java)
 
 
 
