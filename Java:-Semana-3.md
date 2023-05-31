@@ -79,7 +79,7 @@ Por ejemplo, si se tiene una clase llamada MiClase declarada como protected, se 
 
 En Java, el modificador de acceso por defecto (también conocido como "package-private") se aplica cuando no se especifica ningún modificador de acceso. Este modificador permite el acceso a clases, métodos y variables dentro del mismo paquete, pero restringe el acceso desde paquetes externos.
 
-Por ejemplo, si tienes una clase sin ningún modificador de acceso:
+Por ejemplo, si se tiene una clase sin ningún modificador de acceso:
 
 ![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/92409193/c337af52-1231-460d-a3d4-74c023f69443)
 
