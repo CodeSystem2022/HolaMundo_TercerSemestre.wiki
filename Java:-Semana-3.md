@@ -1,6 +1,6 @@
 # Java: Semana 3
 
-A continuación, se verán los ejemplos de la clases 3 de java y otras fuentes para ir entendiendo los diversos conceptos:
+A continuación, se verán los ejemplos de la clase 3 de java y otras fuentes para ir entendiendo los diversos conceptos:
 
  ### Manejo del forEach:
 
