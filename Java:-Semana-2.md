@@ -2,7 +2,7 @@
 
 ## Argumentos variables:
 
-Los argumentos variables, introducidos en Java 5, son una característica que permite pasar un número variable de argumentos a un método. Así por ejemplo, en lugar de especificar cada argumento individualmente, se utiliza el tipo de datos seguido de tres puntos (...) para indicar que se pueden pasar múltiples argumentos de ese tipo. Los argumentos variables se tratan como un array en el método, lo que permite trabajar con ellos de manera conveniente.
+Los argumentos variables, introducidos en Java 5, se refieren a una característica que permite pasar un número variable de argumentos a un método. Así por ejemplo, en lugar de especificar cada argumento individualmente, se utiliza el tipo de datos seguido de tres puntos (...) para indicar que se pueden pasar múltiples argumentos de ese tipo. Los argumentos variables se tratan como un array en el método, lo que permite trabajar con ellos de manera conveniente.
 
 ## Manejo de Enumeraciones (enum):
 Un enum en Java es un tipo de datos especial que define un conjunto fijo de constantes nombradas. Las enumeraciones se utilizan para representar un conjunto limitado de opciones o valores que pueden tener una propiedad. Los valores dentro de una enumeración se definen como constantes y se acceden a ellos utilizando el nombre de la enumeración seguido del valor deseado.
