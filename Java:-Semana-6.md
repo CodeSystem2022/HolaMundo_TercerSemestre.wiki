@@ -5,7 +5,7 @@
 Instalación en Windows
 
 Instalación en Linux y comienzo de curso Docker: Canal Pelado Nerd
-(https://youtu.be/CV_Uf3Dq-EU)
+https://youtu.be/CV_Uf3Dq-EU
 
 ### Curso profundo de Docker: Canal HolaMundo (Recomendado)
 https://youtu.be/4Dko5W96WHg
