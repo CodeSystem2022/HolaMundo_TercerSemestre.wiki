@@ -19,7 +19,7 @@ Cuando se producen múltiples excepciones en un bloque try, puedes manejarlas in
 ### Bloques else y finally al manejar excepciones:
 El bloque else se ejecuta solo si no se produce ninguna excepción en el bloque try. Se utiliza para especificar el código que debe ejecutarse cuando no hay errores. Por otro lado, el bloque finally se ejecuta siempre, haya o no excepciones. Se utiliza para especificar acciones que deben realizarse, como cerrar archivos o liberar recursos, independientemente de si se producen errores o no. Los bloques else y finally proporcionan flexibilidad adicional en el manejo de excepciones y te permiten controlar el flujo de tu programa de manera más precisa.
 
-###**** Creación de clases de Exception personalizadas:
+### Creación de clases de Exception personalizadas:
 En Python, puedes crear tus propias clases de excepción personalizadas heredando de la clase base Exception. Esto te permite definir tus propias excepciones con comportamientos específicos y mensajes de error personalizados. Al crear clases de excepción personalizadas, puedes lanzarlas (levantarlas) en tu código cuando se produce una situación excepcional que requiere una respuesta específica. Esto ayuda a organizar y estructurar el manejo de excepciones en tu programa, proporcionando información más significativa sobre los errores que ocurren.
 
 
