@@ -10,7 +10,6 @@ El manejo de excepciones se refiere a la capacidad de un programa para detectar,
 El procesamiento de excepciones se refiere a las acciones que se realizan cuando una excepción es capturada por un bloque except. Esto puede incluir mostrar un mensaje de error al usuario, registrar el error en un archivo de registro, realizar acciones de limpieza o ejecutar un código alternativo para manejar la situación excepcional. El procesamiento de excepciones permite controlar y responder de manera adecuada a los errores que ocurren durante la ejecución del programa.
 
 
-
 ### Procesar clases de excepción más específicas:
 En Python, las excepciones están organizadas en jerarquías de clases. Al procesar clases de excepción más específicas, puedes capturar y manejar diferentes tipos de excepciones de manera individual. Esto te permite personalizar el manejo de cada tipo de excepción según tus necesidades. Puedes utilizar bloques except separados para capturar excepciones específicas y proporcionar un manejo diferenciado para cada una de ellas.
 
