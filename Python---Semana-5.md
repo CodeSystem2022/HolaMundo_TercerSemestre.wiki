@@ -13,4 +13,25 @@ La lista 'registros_actualizar' contiene los nuevos valores para los registros q
 
 Finalmente, se confirman los cambios utilizando 'conn.commit()' y se cierra la conexión a la base de datos con 'conn.close()'.
 
-### [Ejemplo en código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/Semana%205/actualizar_varios_registros.py)
+## [Ejemplo en código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/Semana%205/actualizar_varios_registros.py)
+
+### Eliminar registros.py
+
+Si se desea eliminar registros en Python, necesitarás acceder a una base de datos o un archivo donde se almacenen los registros. A continuación se mostrará ejemplos de cómo eliminar registros en diferentes escenarios.
+
+## Eliminar registros de una base de datos SQLite utilizando el módulo sqlite3:
+
+![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/106494867/e0ac686c-66b3-4106-a5f1-0089799398bf)
+
+Reemplazar 'nombre_base_datos.db' con el nombre de tu base de datos y 'tabla' con el nombre de la tabla en la que deseas eliminar registros. Además, modifica 'condicion' con la condición que deben cumplir los registros que deseas eliminar.
+
+## Eliminar registros de un archivo CSV:
+
+![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/106494867/81badf3a-9d34-42dc-8ac7-458906586f39)
+
+
+Reemplazar 'nombre_archivo.csv' con el nombre de tu archivo CSV y modifica la lista 'registros_a_eliminar' con los índices de los registros que deseas eliminar (considerando que el primer registro tiene índice 0).
+
+Estos son solo ejemplos básicos de cómo eliminar registros en Python en diferentes contextos. La forma precisa de eliminar registros dependerá del tipo de base de datos o archivo con el que estés trabajando.
+
+##[Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/Semana%205/eliminar_registro.py)
