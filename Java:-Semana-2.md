@@ -23,7 +23,7 @@ También tiene un bloque de inicialización no estático, que se ejecuta cada ve
 La clase tiene un método getIdPersona() para obtener el valor de idPersona.
 Sobrescribe el método toString() para proporcionar una representación de cadena de la instancia de la clase.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/BloquesInicializacion/src/domain/Persona.java)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/BloquesInicializacion/src/domain/Persona.java)
 
 ### Clase TestBloqueInicializacion:
 
@@ -38,7 +38,7 @@ Cada constante de la enumeración tiene un número de países y una cantidad de 
 La enumeración tiene un constructor que toma estos valores y los asigna a los campos correspondientes.
 Proporciona métodos para obtener los valores de los campos (getPaises() y getHabitantes()).
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/Continentes.java)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/Continentes.java)
 
 ### Enumeración Dias:
 
@@ -60,7 +60,7 @@ Contiene el método main() donde se realizan pruebas con enumeraciones.
 Imprime información sobre la enumeración Continentes y utiliza el método getPaises() y getHabitantes() para obtener los valores asociados a la constante AMERICA.
 Llama al método indicarDiaSemana() pasando diferentes constantes de la enumeración Dias para mostrar qué día de la semana es.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/TestEnumeeraciones.java)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/TestEnumeeraciones.java)
 
 
 
