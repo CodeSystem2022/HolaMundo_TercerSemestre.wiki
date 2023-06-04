@@ -12,7 +12,7 @@ El casting se puede dividir en dos tipos: casting implícito y casting explícit
 
 El casting de objetos debe realizarse con precaución para evitar errores de tiempo de ejecución, ya que una conversión incorrecta puede generar excepciones.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana5)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana5)
 
 ## Downcasting y Upcasting:
 
@@ -23,7 +23,7 @@ El downcasting y el upcasting son términos utilizados para describir los tipos 
 - Downcasting: Es el proceso de convertir un objeto a un tipo más específico o más concreto en la jerarquía de clases. Requiere una declaración explícita y solo es válido si el objeto en cuestión es una instancia del tipo de objeto al que se está intentando convertir. Por ejemplo, si tenemos un objeto de tipo "Animal" y queremos tratarlo como un objeto de tipo "Perro", debemos realizar un downcasting explícito y verificar si el objeto es realmente una instancia de la clase "Perro" antes de hacerlo.
 
 Es importante tener en cuenta que el downcasting puede generar excepciones si se intenta convertir un objeto a un tipo incorrecto.
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana5/TestConversionObjetos.java)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana5/TestConversionObjetos.java)
 
 ## Creamos la clase Object:
 
@@ -35,7 +35,7 @@ En Java, por ejemplo, todas las clases se consideran subclases de la clase "Obje
 
 Al crear la clase "Object" como clase base, se establece una estructura común para todos los objetos y se definen las funcionalidades básicas que se esperan de ellos.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana5)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana5)
 
 ## Hashcode y equals:
 
@@ -47,7 +47,7 @@ En la programación orientada a objetos, los métodos "hashCode()" y "equals()" 
 
 Al sobrescribir el método "equals()", se debe garantizar que la comparación sea coherente con el método "hashCode()", es decir, si dos objetos son iguales según el método "equals()", entonces sus códigos hash deben ser iguales.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana5)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana5)
 
 ## Clases Abstractas (abstract):
 
@@ -59,7 +59,7 @@ Las clases abstractas se utilizan para definir una interfaz común y establecer 
 
 Además de los métodos abstractos, una clase abstracta puede contener métodos concretos que proporcionan una implementación predeterminada. Estos métodos pueden ser heredados y utilizados directamente por las clases derivadas sin necesidad de implementarlos nuevamente.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana5)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana5)
 
 En resumen, las clases abstractas proporcionan una estructura común y definición de métodos para las clases derivadas, al tiempo que permiten una mayor flexibilidad y extensibilidad en el diseño de aplicaciones orientadas a objetos.
 
