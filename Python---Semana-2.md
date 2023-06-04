@@ -26,6 +26,6 @@ Es importante tener en cuenta que existen diferentes modos de apertura de archiv
 
 Puede combinarse los modos utilizando diferentes letras, por ejemplo, 'rb' para abrir un archivo en modo binario de solo lectura.
 
-## [Ejemplo en código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/commit/318be1ebaba383d7cfb784171c9861bf6c4e00eb)
+## [Ejemplo en código sobre manejo de archivos] (https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/commit/318be1ebaba383d7cfb784171c9861bf6c4e00eb)
 
 Esto permite comprender la utilidad del **manejo de archivos**, el uso de **with** y **cómo leer archivos** en Python.
