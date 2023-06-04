@@ -1,4 +1,4 @@
-Python - Semana 7
+### Python - Semana 7
 ## Diagrama UML  y looger_base.py en python 
 
 UML (Unified Modeling Language) es un lenguaje gráfico utilizado para visualizar, especificar, construir y documentar sistemas de software. Proporciona una notación estándar para representar estructuras, comportamientos y relaciones entre los diferentes componentes de un sistema.
