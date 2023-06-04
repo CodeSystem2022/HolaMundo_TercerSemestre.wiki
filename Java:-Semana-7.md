@@ -35,6 +35,7 @@ Al implementar una interfaz, la clase debe proporcionar una implementación para
 Las interfaces en Java también pueden heredar de otras interfaces utilizando la palabra clave extends, lo que permite la herencia de interfaces.
 
 
+### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana7/Interfaces)
 
 
 
