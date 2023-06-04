@@ -17,6 +17,7 @@ Véase un ejemplo simple de código:
 
 ![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/106494867/f17cfd8b-8882-4dda-8f7e-c5395727620d)
 
+### [Ejemplo alternativo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/Semana1/NumerosIgualesException.py)
 
 ### Procesar clases de excepción más específicas:
 En Python, las excepciones están organizadas en jerarquías de clases. Al procesar clases de excepción más específicas, puedes capturar y manejar diferentes tipos de excepciones de manera individual. Esto te permite personalizar el manejo de cada tipo de excepción según tus necesidades. Puedes utilizar bloques except separados para capturar excepciones específicas y proporcionar un manejo diferenciado para cada una de ellas.
