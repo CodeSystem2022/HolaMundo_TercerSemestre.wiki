@@ -1,4 +1,4 @@
-Python - Semana 2
+# Python - Semana 2
 ## Manejo de archivos (segunda parte)
 En Python, el manejo de archivos se refiere a la capacidad de leer y escribir archivos en el sistema de archivos del ordenador. La clase principal para manejar archivos en Python es la clase File, que proporciona métodos para interactuar con los archivos.
 
