@@ -21,6 +21,8 @@ Es importante tener en cuenta que existen diferentes modos de apertura de archiv
 'a': modo de anexar (append). Abre el archivo para escritura, pero los nuevos datos se agregan al final del archivo. Si el archivo no existe, se crea.
 'x': modo exclusivo (exclusive). Abre el archivo para escritura, pero solo si el archivo no existe. Si el archivo ya existe, se produce un error.
 'b': modo binario (binary). Abre el archivo en modo binario en lugar de modo de texto.
+
+[Ejemplo de código con 'open' para leer archivos](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/semana2/leer-archivo.py)
 Puede combinarse los modos utilizando diferentes letras, por ejemplo, 'rb' para abrir un archivo en modo binario de solo lectura.
 
 [Ejemplo en código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/commit/318be1ebaba383d7cfb784171c9861bf6c4e00eb)
