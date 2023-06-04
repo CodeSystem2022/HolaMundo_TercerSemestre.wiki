@@ -4,7 +4,7 @@
 ### Manejo de Excepciones:
 El manejo de excepciones se refiere a la capacidad de un programa para detectar, capturar y manejar errores que ocurren durante la ejecución. En Python, esto se logra mediante el uso de bloques try-except. El bloque try contiene el código que puede generar una excepción, y el bloque except se utiliza para capturar y manejar las excepciones que se producen. Al utilizar el manejo de excepciones, puedes controlar cómo se manejan los errores y tomar medidas específicas según el tipo de excepción que se haya producido.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/Semana1/manejo_excepciones.py)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/Semana1/manejo_excepciones.py)
 
 ### Procesamiento de excepciones:
 El procesamiento de excepciones se refiere a las acciones que se realizan cuando una excepción es capturada por un bloque **except**. Esto puede incluir mostrar un mensaje de error al usuario, registrar el error en un archivo de registro, realizar acciones de limpieza o ejecutar un código alternativo para manejar la situación excepcional. El procesamiento de excepciones permite controlar y responder de manera adecuada a los errores que ocurren durante la ejecución del programa.
@@ -17,7 +17,7 @@ Véase un ejemplo simple de código:
 
 ![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/106494867/f17cfd8b-8882-4dda-8f7e-c5395727620d)
 
-### [Ejemplo alternativo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/Semana1/NumerosIgualesException.py)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/Semana1/NumerosIgualesException.py)
 
 ### Procesar clases de excepción más específicas:
 En Python, las excepciones están organizadas en jerarquías de clases. Al procesar clases de excepción más específicas, puedes capturar y manejar diferentes tipos de excepciones de manera individual. Esto te permite personalizar el manejo de cada tipo de excepción según tus necesidades. Puedes utilizar bloques except separados para capturar excepciones específicas y proporcionar un manejo diferenciado para cada una de ellas.
