@@ -29,7 +29,7 @@ Sobrescribe el método toString() para proporcionar una representación de caden
 
 Contiene el método main() donde se crean dos instancias de la clase Persona y se imprime la información de cada una.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/BloquesInicializacion/src/test/TestBloqueInicializacion.java)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/BloquesInicializacion/src/test/TestBloqueInicializacion.java)
 
 ### Enumeración Continentes:
 
@@ -45,14 +45,14 @@ Proporciona métodos para obtener los valores de los campos (getPaises() y getHa
 Define una enumeración que representa los días de la semana.
 Enumera los siete días de la semana como constantes.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/Dias.java)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/Dias.java)
 
 ### Clase TestArgumentosVariables:
 
 Contiene el método main() donde se realizan pruebas con argumentos variables.
 Llama al método imprimirNumeros() varias veces, pasando diferentes conjuntos de números como argumentos.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/TestArgumentosVariables.java)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/semana2/TestArgumentosVariables.java)
 
 ### Clase TestEnumeeraciones:
 
