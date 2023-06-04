@@ -36,7 +36,7 @@ Estos son solo ejemplos básicos de cómo eliminar registros en Python en difere
 
 ## [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/Semana%205/eliminar_registro.py)
 
-## Conectarte a una base de datos PostgreSQL en Python
+## Conectarse a una base de datos PostgreSQL en Python
 
 Para conectarse a una base de datos PostgreSQL en Python, puede utilizarse el **módulo psycopg2**. Una vez instalado, puede utilizarse el siguiente código como ejemplo para conectarte a PostgreSQL en Python:
 
