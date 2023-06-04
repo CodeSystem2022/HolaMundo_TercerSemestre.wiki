@@ -1,5 +1,19 @@
 ## Python - Semana 5
- ## Registros en Python
+ ## Registros en Python: Carga de archivo actualizar varios registros.py con uso de update
+
+Cuando hablamos de cargar un archivo y actualizar varios registros, nos referimos a la tarea de leer los datos almacenados en un archivo y aplicar modificaciones a ciertos registros dentro de esos datos.
+
+La carga del archivo implica abrirlo y leer su contenido en la memoria de la computadora. Esto se puede lograr utilizando funciones o bibliotecas específicas según el formato del archivo, como open para archivos de texto plano, csv para archivos CSV, o bibliotecas específicas para otros formatos como Excel.
+
+Una vez que los datos se han cargado, se puede realizar la actualización de los registros. Esto implica identificar los registros específicos que deseas modificar, ya sea mediante una comparación de sus valores o mediante algún otro criterio de selección. Por ejemplo, podrías buscar registros con un ID determinado o con un valor específico en una columna.
+
+Una vez que se han identificado los registros a actualizar, puedes utilizar la función 'update' para aplicar los cambios necesarios. La implementación de esta función puede variar dependiendo del contexto en el que estés trabajando. Por ejemplo, si estás utilizando una base de datos, podrías ejecutar una consulta de actualización que modifique los valores de los registros. Si estás trabajando con un archivo, podrías sobrescribir los datos existentes con los valores actualizados.
+
+Es importante tener en cuenta que la función 'update' es solo un concepto general que representa la acción de modificar registros. En la práctica, la implementación exacta de esta función puede variar dependiendo de la tecnología o el sistema que estés utilizando para almacenar y administrar los datos.
+
+Después de realizar las actualizaciones, puedes guardar los cambios si es necesario. Esto implica escribir los datos actualizados en el archivo original o en un nuevo archivo, dependiendo de tus requerimientos.
+
+En resumen, cargar un archivo y actualizar varios registros en Python involucra abrir el archivo, leer los datos, identificar los registros a modificar, aplicar los cambios utilizando la función 'update', y guardar los cambios si es necesario. La implementación precisa dependerá del formato del archivo y del sistema en el que estés trabajando.
 
 ### Actualizar varios registros.py
 
