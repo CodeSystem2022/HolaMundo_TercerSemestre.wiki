@@ -1,5 +1,7 @@
 ### Python - Semana 4
 
+## Consulta y creación de BD en Python
+
 En Python, puedes utilizar varios sistemas de gestión de bases de datos (SGBD) para crear y consultar bases de datos. Uno de los SGBD más populares es SQLite, que es una base de datos ligera y de fácil integración con Python. A continuación, se muestra cómo crear y consultar una base de datos SQLite en Python:
 
 1. Importar el módulo sqlite3 para trabajar con SQLite en Python:
