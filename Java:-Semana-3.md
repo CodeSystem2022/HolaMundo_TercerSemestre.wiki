@@ -13,7 +13,7 @@ Por ejemplo, considera una lista de números:
 numeros.forEach(numero -> System.out.println(numero));
 En este caso, la expresión lambda numero -> System.out.println(numero) se aplicará a cada número en la lista, imprimiéndolos en la consola.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana3/ForEach-Persona.java)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana3/ForEach-Persona.java)
 
 ### Autoboxing y Unboxing:
 Autoboxing y unboxing son conceptos relacionados con la conversión automática entre tipos primitivos y sus respectivos tipos de envoltura (wrapper) en Java.
@@ -37,7 +37,7 @@ El unboxing, por otro lado, es la conversión automática de un tipo de envoltur
 ![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/92409193/926f2570-379b-45f1-8764-fb49ce40d637)
 
 Estos mecanismos de autoboxing y unboxing son útiles cuando trabajas con colecciones genéricas, que solo aceptan objetos y no tipos primitivos.
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana3/Manejo%20de%20archivos.java)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana3/Manejo%20de%20archivos.java)
 
 ### Modificadores de acceso public:
 
@@ -55,7 +55,7 @@ Cuando se declara una clase, método o variable con el modificador public, se ha
 Por ejemplo, si se tiene una clase llamada MiClase declarada como public, se puede acceder a ella desde cualquier otra clase:
 
 ![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/92409193/66719bbd-8ceb-4573-b02e-b9dd643911a5)
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana3/Mod-Acc-public-TestModificadoresAcceso.java)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana3/Mod-Acc-public-TestModificadoresAcceso.java)
 
 ### Modificadores de acceso protected:
 
@@ -70,7 +70,7 @@ Cuando se declara una clase, método o variable con el modificador protected, se
 Por ejemplo, si se tiene una clase llamada MiClase declarada como protected, se puede acceder a ella desde clases derivadas:
 
 ![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/92409193/f33e8a43-963d-4e3a-8243-98c510727656)
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana3/ModificadoresAcceso/src/Paquete1/Clase1.java)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana3/ModificadoresAcceso/src/Paquete1/Clase1.java)
 
 ### Modificadores de acceso default o package:
 <p>
@@ -84,7 +84,7 @@ Por ejemplo, si se tiene una clase sin ningún modificador de acceso:
 ![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/92409193/c337af52-1231-460d-a3d4-74c023f69443)
 
 En este caso, la clase MiClase será accesible solo desde otras clases dentro del mismo paquete, pero no desde paquetes externos.
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana3)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana3)
 
 ### Modificador de acceso private:
 
@@ -100,7 +100,7 @@ Por ejemplo, si tienes un método declarado como private:
 
 En este caso, el método miMetodo solo puede ser accedido desde otros métodos dentro de la misma clase.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana3)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana3)
 
 
 
