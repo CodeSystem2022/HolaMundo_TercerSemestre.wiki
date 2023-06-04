@@ -1,5 +1,5 @@
 ## Python - Semana 5
- ## Registros en Python: Carga de archivo actualizar varios registros.py con uso de update
+ ## Registros en Python: Cargar archivo y actualizar varios registros.py con uso de update
 
 Cuando hablamos de cargar un archivo y actualizar varios registros, nos referimos a la tarea de leer los datos almacenados en un archivo y aplicar modificaciones a ciertos registros dentro de esos datos.
 
