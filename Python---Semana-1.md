@@ -46,17 +46,21 @@ Un ejemplo de cómo crear una clase de excepción personalizada es el siguiente 
 
 ¡Exactamente! En Python, puedes crear tus propias clases de excepción personalizadas heredando de la clase base Exception o de alguna de sus subclases. Al hacerlo, puedes definir comportamientos específicos y mensajes de error personalizados para tus excepciones.
 
-Aquí tienes un ejemplo de cómo crear una clase de excepción personalizada:
+Aquí se aprecia un ejemplo de cómo crear una clase de excepción personalizada:
 
-python
-Copy code
-class MiExcepcion(Exception):
+
+
+_________________________________________________________________________________
+
+
+class MiExcepcion(Exception): 
     def __init__(self, mensaje):
         self.mensaje = mensaje
 
     def __str__(self):
         return f"MiExcepcion: {self.mensaje}"
 
+_________________________________________________________________
 En este ejemplo, se ha creado la clase **MiExcepcion** que hereda de la clase base **Exception**. Se ha definido un método **__init__()** para inicializar la excepción con un mensaje y un método **__str__()** para proporcionar una representación en forma de cadena de la excepción.
 
 Puede personalizarse aún más la clase de excepción agregando métodos y atributos adicionales según las necesidades del programador. Por ejemplo, puede agregarse métodos para obtener información adicional sobre la excepción o atributos para almacenar datos relevantes.
