@@ -34,4 +34,18 @@ Reemplazar 'nombre_archivo.csv' con el nombre de tu archivo CSV y modifica la li
 
 Estos son solo ejemplos básicos de cómo eliminar registros en Python en diferentes contextos. La forma precisa de eliminar registros dependerá del tipo de base de datos o archivo con el que estés trabajando.
 
-##[Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/Semana%205/eliminar_registro.py)
+## [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/Semana%205/eliminar_registro.py)
+
+## Conectarte a una base de datos PostgreSQL en Python
+
+Para conectarse a una base de datos PostgreSQL en Python, puede utilizarse el **módulo psycopg2**. Una vez instalado, puede utilizarse el siguiente código como ejemplo para conectarte a PostgreSQL en Python:
+
+![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/106494867/0a3ece3b-002c-4aca-803d-481d1b20802e)
+
+Es preciso asegurarse de reemplazar los valores en conn_params con los correspondientes a tu configuración de PostgreSQL. Después de establecer la conexión, puede utilizarse el cursor para ejecutar consultas y obtener los resultados.
+
+Será necesario recordar cerrar el cursor y la conexión una vez que se haya terminado de trabajar con la base de datos. Esto liberará los recursos correctamente.
+
+Este es solo un ejemplo básico para conectarte a PostgreSQL. Dependiendo de los requerido en cada ocasión, es posible que deba ajustarse y ampliar el código para adaptarlo al caso específico.
+
+## [Ejemplos de códigos](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Python/Semana%205)
