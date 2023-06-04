@@ -12,7 +12,7 @@ En la clase hija, se declara un método con la misma firma (nombre, parámetros 
 El nuevo método de la clase hija proporciona una implementación diferente al método de la clase padre.
 Cuando se llama al método en una instancia de la clase hija, se ejecuta la implementación del método de la clase hija en lugar de la implementación del método de la clase padre.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana4)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana4)
 
 ## Polimorfismo:
 El polimorfismo es un principio fundamental de la programación orientada a objetos que permite que un objeto pueda tomar diferentes formas o comportarse de diferentes maneras. En el contexto de la herencia, el polimorfismo se logra a través de la sobreescritura de métodos y la vinculación dinámica. Esto significa que un objeto de una clase específica puede ser tratado como un objeto de una clase más general, lo que permite que los métodos de la clase más general sean invocados en el objeto específico. El polimorfismo proporciona flexibilidad y extensibilidad en el diseño de programas, ya que los objetos pueden responder de manera diferente a la misma llamada de método según su tipo real.
@@ -23,7 +23,7 @@ La existencia de una jerarquía de clases donde una clase más general (clase pa
 Una clase hija que hereda de la clase padre y proporciona una implementación diferente para el método heredado.
 La capacidad de tratar una instancia de una clase hija como si fuera una instancia de la clase padre, lo que permite invocar el método heredado en la instancia de la clase hija.
 La selección del método específico a ejecutar se realiza en tiempo de ejecución, basándose en el tipo real del objeto.
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana4/Polimorfismo.java)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Java/Semana4/Polimorfismo.java)
 
 ## Instancia:
 
@@ -37,7 +37,7 @@ Cada instancia tiene su propia copia de los atributos definidos en la clase, lo 
 Las instancias pueden acceder y modificar sus atributos, así como invocar los métodos definidos en la clase.
 Las instancias son independientes entre sí y pueden existir múltiples instancias de una misma clase.
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana4)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/main/Java/Semana4)
 
 
 
