@@ -1,8 +1,8 @@
 Python - Semana 2
-### Manejo de archivos (segunda parte)
+## Manejo de archivos (segunda parte)
 En Python, el manejo de archivos se refiere a la capacidad de leer y escribir archivos en el sistema de archivos del ordenador. La clase principal para manejar archivos en Python es la clase File, que proporciona métodos para interactuar con los archivos.
 
-### Instrucción **'with'** y 'open'
+## Instrucción **'with'** y 'open'
 La instrucción **with** se utiliza comúnmente en Python para trabajar con recursos externos, como archivos. El bloque **with** se encarga automáticamente de la apertura y cierre adecuados del archivo, incluso si se produce una excepción durante el proceso. Proporciona una forma más segura y conveniente de trabajar con archivos, evitando errores comunes como olvidar cerrar el archivo.
 
 Aquí se observa un ejemplo de cómo usar **with** para leer un archivo en Python:
