@@ -4,9 +4,9 @@ En el contexto de Python, "servicio" y "dominio" son términos que pueden referi
 ## Servicio en Python:
 En Python, un servicio generalmente se refiere a una funcionalidad o conjunto de funcionalidades que se proporcionan a través de una interfaz específica. Puede ser un servicio web, un servicio de bases de datos, un servicio de mensajería, entre otros. Un servicio puede ser desarrollado en Python utilizando diferentes frameworks y bibliotecas según el tipo de servicio que se desee crear. Por ejemplo, Flask o Django son frameworks populares para construir servicios web en Python.
 
-Ejemplo de servicio en Python utilizando Flask (servicio web):
+*Ejemplo de servicio en Python utilizando Flask (servicio web):*
 
-![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/106494867/cc235f16-6d1d-4a3e-93b5-dc6184bcb54b)
+> > > ![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/106494867/cc235f16-6d1d-4a3e-93b5-dc6184bcb54b)
 
 En este ejemplo, estamos utilizando el framework Flask para crear un servicio web básico. Cuando se accede a la ruta "/api/hola" a través de un navegador o una solicitud HTTP, el servicio responde con un mensaje JSON.
 
