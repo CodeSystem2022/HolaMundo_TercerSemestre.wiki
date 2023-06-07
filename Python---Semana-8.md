@@ -7,6 +7,7 @@ Esta parte del código define una clase llamada "Conexion" que se encarga de est
 
 - obtenerConexion(): Este método estático devuelve una conexión a la base de datos. Si la conexión aún no se ha establecido, intenta establecerla utilizando los detalles de conexión proporcionados. Si se produce algún error, se registra un mensaje de error y se finaliza el programa.
 - obtenerCursor(): Este método estático devuelve un cursor de base de datos, que se utiliza para ejecutar consultas en la base de datos. Si el cursor no se ha creado previamente, se obtiene una conexión llamando al método obtenerConexion(). Si se produce algún error, se registra un mensaje de error y se finaliza el programa.
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/semana8/Python/Semana%208/conexion.py)
 
 ## Configuración del registro (logging):
 
