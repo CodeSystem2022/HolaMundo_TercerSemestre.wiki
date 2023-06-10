@@ -3,18 +3,23 @@
 La palabra "static" en la programación se utiliza para indicar que un elemento (método o atributo) pertenece a la clase en sí misma en lugar de pertenecer a una instancia específica de la clase. Veamos cómo se utiliza en diferentes contextos:
 
 ## Métodos estáticos:
+
 Los métodos estáticos se definen utilizando la palabra clave "static" y pueden ser llamados directamente en la clase sin necesidad de crear una instancia de la clase. Estos métodos no tienen acceso a los atributos no estáticos de la clase y se utilizan principalmente para realizar tareas que no dependen de un estado específico de un objeto.
 
 ## Atributos estáticos:
+
 Los atributos estáticos también se definen utilizando la palabra clave "static". A diferencia de los atributos no estáticos, los atributos estáticos se comparten entre todas las instancias de una clase. Esto significa que todas las instancias de la clase comparten el mismo valor de un atributo estático.
 
 ## Atributos estáticos vs. No estáticos:
+
 Los atributos no estáticos son específicos de cada instancia de la clase, lo que significa que cada instancia tiene su propia copia del atributo. Por otro lado, los atributos estáticos se comparten entre todas las instancias y solo existe una copia del atributo en la memoria.
 
 ## Uso de la palabra "static":
+
 La palabra "static" se utiliza para indicar que un método o atributo pertenece a la clase en sí misma y no a las instancias individuales de la clase. Permite acceder a los elementos de la clase sin crear una instancia de la misma.
 
 ## Creación de constantes estáticas:
+
 Una constante estática se define utilizando la palabra clave "static" y se utiliza para representar un valor que no cambiará durante la ejecución del programa. Se puede acceder a la constante a través de la clase sin necesidad de crear una instancia de la misma.
 
 En resumen, la palabra "static" se utiliza en la programación para indicar que un método o atributo pertenece a la clase en sí misma en lugar de a una instancia específica de la clase. Esto permite el acceso directo a los elementos de la clase sin la necesidad de crear objetos y permite compartir valores entre todas las instancias de la clase. También se utiliza para crear constantes que no cambian durante la ejecución del programa.
