@@ -30,7 +30,7 @@ Se agrega una propiedad adicional codigo específica de los clientes y se llama 
 
 ### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Javascript/Novena%20semana/Cliente.js)
 
-Cargando todo en una sola plantilla:
+## Cargando todo en una sola plantilla:
 
 Esta parte del código muestra cómo se pueden definir las clases Persona, Empleado y Cliente en un solo archivo, con cada definición de clase separada.
 Prueba Clase Persona:
