@@ -49,4 +49,4 @@ Se utiliza para lanzar objetos de tipo Throwable. Cuando se lanza una excepción
 ![image](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/111799490/e69c912b-d7bd-4531-8411-ec72ed486c44)
 
 
-### [Código de ejemplo](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/semana8/Java/Semana8)
+### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/tree/semana8/Java/Semana8)
