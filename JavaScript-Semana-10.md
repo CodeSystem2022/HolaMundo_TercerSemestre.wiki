@@ -1,1 +1,0 @@
-### [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Javascript/Novena%20semana/Persona.js)
