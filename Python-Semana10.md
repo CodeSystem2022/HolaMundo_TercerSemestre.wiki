@@ -66,7 +66,7 @@ El bloque if __name__ == '__main__': muestra ejemplos de registro de diferentes 
 
 ## [Ejemplo de código](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/Python/semana10/logger_base.py)
 
- Como se ha visto, Este código representa una implementación básica de un sistema de registro de personas utilizando clases para representar las entidades (Persona, PersonaDAO, Conexion) y el registro de mensajes para el seguimiento y depuración del programa. También se incluye una integración básica con una base de datos PostgreSQL para realizar operaciones CRUD en la tabla persona.
+ Como se ha visto, este código representa una implementación básica de un sistema de registro de personas utilizando clases para representar las entidades (Persona, PersonaDAO, Conexion) y el registro de mensajes para el seguimiento y depuración del programa. También se incluye una integración básica con una base de datos PostgreSQL para realizar operaciones CRUD en la tabla persona.
 
 
 
