@@ -92,7 +92,7 @@ menu(): Muestra el menú de opciones al usuario y solicita su selección. Luego,
 ### [Código: funciones.py](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/app/funciones.py)
 Link del video con la explicación del programa en profundidad:
 
-### [Link del Proyecto Integrador:](https://drive.google.com/file/d/1IdhbQ1IC0SWzLUoB_OhoYF7xJNIqMB4t/view?usp=sharing) 
+### [Link del Proyecto Integrador](https://drive.google.com/file/d/1IdhbQ1IC0SWzLUoB_OhoYF7xJNIqMB4t/view?usp=sharing) 
 
 
 
