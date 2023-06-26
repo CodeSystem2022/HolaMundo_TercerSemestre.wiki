@@ -1,80 +1,101 @@
 <h1 align="center">Proyecto Integrador Hola mundo</h1>
+
+Nuestro Proyecto Integrador consiste en un programa de gestión de ventas que utiliza módulos y archivos separados para organizar las funcionalidades. El archivo principal (main.py) controla el flujo del programa, mientras que los otros archivos y módulos contienen las clases, atributos y métodos necesarios para realizar consultas a la base de datos, realizar operaciones y mostrar resultados en la interfaz de usuario.
   
-## **1. Descripción**
+## **Explicación de nuestro código**
 
-Palta es una empresa especializada en servicios de entrega de comidas saludables, con presencia en todo el país. Para asegurar un eficiente desarrollo de las tareas administrativas, el país se divide en cinco zonas geográficas: Norte, Sur, Este, Oeste y Centro. Cada una de estas zonas cuenta con un equipo de vendedores dedicados a la gestión y coordinación de las operaciones.
+### main.py:
 
-Nosotros somos Hola Mundo, alumnos de la UTN Regional San Rafael y queremos presentarles nuestro programa diseñado especialmente para esta empresa con la finalidad de optimizar sus operaciones. 
+En primer lugar, se importan los siguientes módulos y archivos: operaciones del paquete database, baseDatos del paquete database, constantes del paquete static, y todas las funciones y clases del paquete app.
 
-En los siguientes apartados explicamos en qué consiste nuestro programa. 
-   
-## **2. Funcionalidades del programa**
+En segundo lugar, se define una función main que contiene un bucle while que se ejecuta hasta que se realicen tres intentos de inicio de sesión o se inicie sesión correctamente. En cada iteración del bucle, se solicita al usuario que ingrese el nombre de usuario y la contraseña.
 
-La empresa almacena sus datos y obtiene estadísticas sobre el comportamiento de sus representantes y de las ventas. El equipo Hola mundo trabaja con Python y una base de datos relacional, en este caso PostresSQL, la cual almacena los datos recibidos de los empleados y opera con los mismos. Una vez cargada la información, a través de un menú, el programa puede mostrar:
+Si se inicia sesión correctamente, se establece una conexión a la base de datos y se llama a la función menu del módulo app pasando la conexión de la base de datos como argumento.
 
- - Total de ventas por zonas
- - Total de vendedores
- - Total de ventas de cada representante 
- - Mayor venta, indicando el número de representante que la realizó
- - Datos anteriores
- - Limpiar pantalla
- - Salir del menú
+Si no se inicia sesión correctamente, se muestra un mensaje de error y se pregunta al usuario si desea volver a intentarlo. Si el usuario elige volver a intentarlo, se incrementa el contador de intentos y continúa el bucle. Si el usuario elige no volver a intentarlo, se rompe el bucle y finaliza el programa.
 
-## **3. Estructura general del programa:**
+Al final, se llama a la función main si el script se ejecuta como el archivo principal.
 
-A continuación, se presenta la estructura general del programa:
+### [Código: main.py](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/main.py)
 
-### Punto de entrada principal:
+### baseDatos.py:
 
-- Archivo main.py: Contiene la función main() que es el punto de entrada principal del programa. Controla el flujo de ejecución, incluyendo el inicio de sesión, la conexión a la base de datos y la navegación por el menú de opciones.
-  
-### Base de datos:
+Este archivo se encarga de establecer la conexión con la base de datos PostgreSQL y cerrar la conexión cuando es necesario.
 
-- Archivo baseDatos.py: Contiene funciones para la conexión y cierre de la conexión a la base de datos PostgreSQL.
+Funciones:
+- conectar(): Esta función establece la conexión con la base de datos PostgreSQL utilizando los parámetros de conexión especificados (usuario, contraseña, host, puerto, base de datos). Retorna el objeto de conexión.
+- cerrar_conexion(conexion): Esta función recibe el objeto de conexión como parámetro y lo cierra, terminando la conexión con la base de datos.
 
-### Operaciones de base de datos:
+### [Código: baseDatos.py](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/database/baseDatos.py)
 
-- Archivo operaciones.py: Contiene varias funciones que realizan consultas a la base de datos y procesan los resultados.
-- Archivo constantes.py: Define constantes que contienen consultas SQL utilizadas en las operaciones de base de datos.
+### operaciones.py:
 
-### Interfaz de usuario:
+Este archivo contiene las funciones que realizan operaciones en la base de datos, como consultas y procesamiento de resultados.
 
-- Archivo login.py: Proporciona funciones para la gestión del inicio de sesión del usuario.
-- Archivo usuario.py: Define la clase Usuario que representa a un usuario y contiene métodos relacionados con la autenticación.
-- Archivo funciones.py: Contiene la función menu() que muestra el menú de opciones y gestiona la interacción con el usuario.
-- Archivo constantes.py: Define constantes que contienen mensajes y opciones para la interfaz de usuario.
-  
-## **3.1 Componentes de la base de datos:** 
+Funciones:
 
-La base de datos se estructura de la siguiente manera: 
+- primeraFuncion(bd): Realiza una consulta a la base de datos para obtener el total de ventas por zona. Imprime los resultados en una tabla utilizando la librería PrettyTable.
+- segundaFuncion(bd): Realiza una consulta a la base de datos para obtener el total de vendedores. Imprime los resultados en una tabla utilizando la librería PrettyTable.
+- terceraFuncion(bd): Realiza una consulta a la base de datos para obtener las ventas de un vendedor específico. Imprime los resultados en una tabla utilizando la librería PrettyTable.
+- cuartaFuncion(bd): Realiza una consulta a la base de datos para obtener el total de ventas realizadas por un vendedor específico. Imprime el resultado en pantalla.
+- quintaFuncion(bd): Realiza una consulta a la base de datos para obtener el vendedor que ha realizado el mayor número de ventas. Imprime el resultado en pantalla.
+- sextaFuncion(bd): Realiza una consulta a la base de datos para obtener las ventas realizadas en una fecha específica. Imprime los resultados en una tabla utilizando la librería PrettyTable.
 
-Existen 3 tablas principales:
+### [Código: operaciones.py](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/database/operaciones.py)
 
-- Zona: con id y 5 zonas distintas. Cada una de ellas se establecen en orden numérico del 1 al 5
-(norte,sur,este,oeste,centro)
+### constantes.py:
 
-- Vendedor: con su respectivo nombre e id. 
+Este archivo contiene constantes utilizadas en el programa, como mensajes, consultas SQL y opciones de menú.
 
-- Venta: Cada una posee su  id y nombre correspondiente, id de la zona, id del vendedor que realizó la operación y fecha.
+Constantes:
 
-## **4. Explicación del código en detalle** 
-El link es un video donde se explica todo a profundidad:
+- MENU: Contiene el texto del menú de opciones que se muestra al usuario.
+- BIENVENIDA: Contiene el mensaje de bienvenida al sistema.
+- ERROR: Contiene el mensaje de error que se muestra al usuario en caso de seleccionar una opción incorrecta.
+- TOTAL_VENTAS: Consulta SQL para obtener el total de ventas por zona.
+- TOTAL_VENDEDORES: Consulta SQL para obtener el total de vendedores.
+- INPUT_ID_USER: Mensaje que solicita al usuario ingresar el ID de un vendedor.
+- VENTAS_VENDEDOR: Consulta SQL para obtener las ventas de un vendedor específico.
+- MAYOR_VENTA: Consulta SQL para obtener el vendedor con la mayor cantidad de ventas.
 
-[Link del Proyecto Integrador:](https://drive.google.com/file/d/1IdhbQ1IC0SWzLUoB_OhoYF7xJNIqMB4t/view?usp=sharing) 
+### [Código: constantes.py](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/static/constantes.py)
 
-## **5. Tecnologías utilizadas:**
+### login.py:
 
-<div class="contenedor-imagenes">
-  <img src="https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/92409193/78bdf7ea-edb8-4911-a57b-a07e194f0172" width="50"><figcaption>Python</figcaption> 
-  <img src="https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/92409193/89fe2490-43fd-4fce-be7d-1547fcb5b665" width="60"> <figcaption>PosgreSQL</figcaption>
-</div>
+Este archivo contiene funciones relacionadas con el inicio de sesión del usuario.
 
-## **6. Integrantes del equipo que han participado en la elaboración del Proyecto Integrador:** 
+Funciones:
 
- * Montiel, Israel Leonardo 
- * Morales, María Rosa 
- * Ortiz, Carlos Gustavo
- * Rodeles, Francisco 
+- login(): Solicita al usuario que ingrese su nombre de usuario y contraseña. Luego, llama a la función iniciar_sesion() del archivo usuario.py para verificar las credenciales del usuario.
+- establecer_usuario(nombre_usuario, contraseña): Almacena el nombre de usuario y la contraseña proporcionados en variables globales.
+
+### [Código: login.py](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/app/login.py)
+
+### usuario.py:
+
+Este archivo define la clase Usuario que representa a un usuario y contiene métodos relacionados con la autenticación.
+
+Clase:
+
+- Usuario: Contiene métodos para verificar las credenciales del usuario y obtener el nombre de usuario actualmente establecido.
+
+### [Código: usuario.py](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/app/usuario.py)
+
+### funciones.py:
+
+Este archivo contiene la función menu() que muestra el menú de opciones y gestiona la interacción con el usuario.
+
+Funciones:
+
+menu(): Muestra el menú de opciones al usuario y solicita su selección. Luego, llama a la función correspondiente según la opción elegida.
+
+### [Código: funciones.py](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/app/funciones.py)
+Link del video con la explicación del programa en profundidad:
+
+### [Link del Proyecto Integrador:](https://drive.google.com/file/d/1IdhbQ1IC0SWzLUoB_OhoYF7xJNIqMB4t/view?usp=sharing) 
+
+
+
 
 
 
