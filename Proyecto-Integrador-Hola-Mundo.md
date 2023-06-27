@@ -97,7 +97,26 @@ menu(): Muestra el menú de opciones al usuario y solicita su selección. Luego,
 
 ### [Código: funciones.py](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/app/funciones.py)
 
+## Base de datos
 
+La base de datos utilizada es PostgreSQL, sobre la cual el módulo psycopg2 es importado y utilizado para establecer la conexión.
+
+Se han generados 3 tablas en la base de datos (venta, vendedor y zona), sobres las cuales se realizan consultas que involucran a las mismas en las funciones del módulo operaciones.
+
+Se utilizan claves primarias y claves foráneas para establecer relaciones entre las tablas. Por ejemplo, en las consultas de las funciones terceraFuncion y cuartaFuncion, se utilizan declaraciones INNER JOIN para unir las tablas venta y vendedor utilizando las claves foráneas venta.id_vendedor y vendedor.id.
+
+Las consultas SQL utilizadas en las funciones del módulo operaciones extraen datos de las tablas y realizan cálculos o filtros específicos. En este sentido, hay consultas que obtienen el total de ventas por zona, el total de vendedores, las ventas de un vendedor específico, etc.
+
+A continuación se observan las tablas generadas: 
+
+![WhatsApp Image 2023-06-27 at 10 28 11 AM](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/92409193/c011db50-9a5c-4a3d-88dc-9611a7493bb1)
+<figcaption>Ventas</figcaption> 
+
+![vend1](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/92409193/df593a26-8ce3-42fc-86d4-6ac3ca6dac64)
+<figcaption>Vendedor</figcaption>
+
+![zona1](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/92409193/605bed26-4623-4950-b064-d88531ab13e9)
+<figcaption>Zona</figcaption>
 
 
 
