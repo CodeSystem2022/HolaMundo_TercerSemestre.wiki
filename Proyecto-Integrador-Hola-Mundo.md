@@ -1,6 +1,12 @@
 <h1 align="center">Proyecto Integrador Hola mundo</h1>
 
 Nuestro Proyecto Integrador consiste en un programa de gestión de ventas que utiliza módulos y archivos separados para organizar las funcionalidades. El archivo principal (main.py) controla el flujo del programa, mientras que los otros archivos y módulos contienen las clases, atributos y métodos necesarios para realizar consultas a la base de datos, realizar operaciones y mostrar resultados en la interfaz de usuario.
+
+## **Video explicativo del código de nuestro trabajo final**
+
+A continuación, se adjunta el link del video con la explicación del programa en profundidad:
+
+### [Link del Proyecto Integrador](https://drive.google.com/file/d/1IdhbQ1IC0SWzLUoB_OhoYF7xJNIqMB4t/view?usp=sharing) 
   
 ## **Explicación de nuestro código**
 
@@ -90,9 +96,6 @@ Funciones:
 menu(): Muestra el menú de opciones al usuario y solicita su selección. Luego, llama a la función correspondiente según la opción elegida.
 
 ### [Código: funciones.py](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/app/funciones.py)
-Link del video con la explicación del programa en profundidad:
-
-### [Link del Proyecto Integrador](https://drive.google.com/file/d/1IdhbQ1IC0SWzLUoB_OhoYF7xJNIqMB4t/view?usp=sharing) 
 
 
 
