@@ -118,9 +118,11 @@ A continuación se observan las tablas generadas:
 ![zona1](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/92409193/605bed26-4623-4950-b064-d88531ab13e9)
 <figcaption>Zona</figcaption>
 
-[backupWindows.sql](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/backupsSQL/backupWindows.sql)
+## Vista de la base de datos: 
 
-[backupUbuntu.sql](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/backupsSQL/backupUbuntu.sql)
+### [backupWindows.sql](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/backupsSQL/backupWindows.sql)
+
+### [backupUbuntu.sql](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/backupsSQL/backupUbuntu.sql)
 
 
 
