@@ -101,7 +101,7 @@ menu(): Muestra el menú de opciones al usuario y solicita su selección. Luego,
 
 La base de datos utilizada es PostgreSQL, sobre la cual el módulo psycopg2 es importado y utilizado para establecer la conexión.
 
-Se han generados 3 tablas en la base de datos (venta, vendedor y zona), sobres las cuales se realizan consultas que involucran a las mismas en las funciones del módulo operaciones.
+Se han generados 3 tablas en la base de datos (venta, vendedor y zona), sobre las cuales se realizan consultas que involucran a las mismas en las funciones del módulo operaciones.
 
 Se utilizan claves primarias y claves foráneas para establecer relaciones entre las tablas. Por ejemplo, en las consultas de las funciones terceraFuncion y cuartaFuncion, se utilizan declaraciones INNER JOIN para unir las tablas venta y vendedor utilizando las claves foráneas venta.id_vendedor y vendedor.id.
 
@@ -118,7 +118,9 @@ A continuación se observan las tablas generadas:
 ![zona1](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/assets/92409193/605bed26-4623-4950-b064-d88531ab13e9)
 <figcaption>Zona</figcaption>
 
+[backupWindows.sql](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/backupsSQL/backupWindows.sql)
 
+[backupUbuntu.sql](https://github.com/CodeSystem2022/HolaMundo_TercerSemestre/blob/main/trabajo_final/backupsSQL/backupUbuntu.sql)
 
 
 
